@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "YaoConeGraft: Zero-k-d-Tree 2-Hop Local Empty-Wedge Graph Repair for 2D Euclidean TSP"
+message: "If you use this software or technical report, please cite it as below."
+type: software
+authors:
+  - family-names: "Davis"
+    given-names: "Brian"
+version: "1.0.0"
+date-released: "2026-12-08"
+repository-code: "https://github.com/sketchbook22/yaoConeGraft"
+license: MIT
+keywords:
+  - computational-geometry
+  - yao-graph
+  - delaunay-triangulation
+  - traveling-salesman-problem
+  - candidate-sets

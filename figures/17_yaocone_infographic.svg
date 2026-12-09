@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 860" width="1280" height="860">
+<rect width="1280" height="860" fill="#F8FAFC"/>
+<rect x="0.0" y="0.0" width="1280.0" height="92.0" fill="#5B21B6" fill-opacity="1.00"/>
+<text x="40.0" y="42.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">2-Hop Local YaoConeGraft: Zero-k-d-Tree Adaptive Cone Repair for Hard PCB Corridors</text>
+<text x="40.0" y="70.0" font-family="Liberation Sans, Arial, sans-serif" font-size="13.5" fill="#DDD6FE" text-anchor="start">64 ms on n = 10,000 (15.8x Faster than Fixed Yao-8)  |  Breaks 2-Pass PCB Wall  |  Shortest PCB_1000 Tours (-2.88%)</text>
+<rect x="24.0" y="112.0" width="604.0" height="352.0" rx="10" fill="#FFFFFF" fill-opacity="1.00" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="24.0" y="112.0" width="604.0" height="40.0" rx="10" fill="#EDE9FE" fill-opacity="1.00"/>
+<rect x="24.0" y="138.0" width="604.0" height="14.0" fill="#EDE9FE" fill-opacity="1.00"/>
+<text x="42.0" y="138.0" font-family="Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#5B21B6" text-anchor="start">1. Fixed Yao-Graph vs. Our Adaptive 2-Hop YaoConeGraft</text>
+<text x="169.0" y="178.0" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#64748B" text-anchor="middle">Normal Fixed Yao-6</text>
+<text x="169.0" y="195.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" fill="#64748B" text-anchor="middle">6 rigid 60° cones + k-d tree</text>
+<line x1="169.0" y1="296.0" x2="245.0" y2="296.0" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,3"/>
+<line x1="169.0" y1="296.0" x2="207.0" y2="361.8" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,3"/>
+<line x1="169.0" y1="296.0" x2="131.0" y2="361.8" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,3"/>
+<line x1="169.0" y1="296.0" x2="93.0" y2="296.0" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,3"/>
+<line x1="169.0" y1="296.0" x2="131.0" y2="230.2" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,3"/>
+<line x1="169.0" y1="296.0" x2="207.0" y2="230.2" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,3"/>
+<circle cx="169.0" cy="296.0" r="76.0" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+<circle cx="169.0" cy="296.0" r="6.0" fill="#64748B" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="169.0" y="398.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Queries ALL 6 cones globally</text>
+<text x="169.0" y="416.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#64748B" text-anchor="middle">1,014 ms on n=10k (Yao-8)</text>
+<line x1="316.0" y1="168.0" x2="316.0" y2="444.0" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="472.0" y="178.0" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle">Our 2-Hop Local YaoConeGraft</text>
+<text x="472.0" y="195.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" fill="#7C3AED" text-anchor="middle">Adaptive &gt;=110° empty wedge, ZERO k-d tree</text>
+<polygon points="472.0,308.0 397.5,265.0 406.1,252.7 416.7,242.1 429.0,233.5 442.6,227.2 457.1,223.3 472.0,222.0 486.9,223.3 501.4,227.2 515.0,233.5 527.3,242.1 537.9,252.7 546.5,265.0" fill="#EDE9FE" fill-opacity="0.55" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="472.0" y1="308.0" x2="397.5" y2="265.0" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="397.5" y1="265.0" x2="406.1" y2="252.7" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="406.1" y1="252.7" x2="416.7" y2="242.1" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="416.7" y1="242.1" x2="429.0" y2="233.5" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="429.0" y1="233.5" x2="442.6" y2="227.2" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="442.6" y1="227.2" x2="457.1" y2="223.3" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="457.1" y1="223.3" x2="472.0" y2="222.0" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="472.0" y1="222.0" x2="486.9" y2="223.3" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="486.9" y1="223.3" x2="501.4" y2="227.2" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="501.4" y1="227.2" x2="515.0" y2="233.5" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="515.0" y1="233.5" x2="527.3" y2="242.1" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="527.3" y1="242.1" x2="537.9" y2="252.7" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="537.9" y1="252.7" x2="546.5" y2="265.0" stroke="#7C3AED" stroke-width="1.5"/>
+<line x1="546.5" y1="265.0" x2="472.0" y2="308.0" stroke="#7C3AED" stroke-width="1.5"/>
+<text x="450.0" y="264.0" font-family="Liberation Sans, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#5B21B6" text-anchor="end">&gt;= 110°</text>
+<text x="450.0" y="277.0" font-family="Liberation Sans, Arial, sans-serif" font-size="9.8" fill="#5B21B6" text-anchor="end">empty wedge</text>
+<line x1="472.0" y1="308.0" x2="420.0" y2="320.0" stroke="#2563EB" stroke-width="2.0"/>
+<circle cx="420.0" cy="320.0" r="4.5" fill="#2563EB" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="472.0" y1="308.0" x2="524.0" y2="320.0" stroke="#2563EB" stroke-width="2.0"/>
+<circle cx="524.0" cy="320.0" r="4.5" fill="#2563EB" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="472.0" y1="308.0" x2="450.0" y2="352.0" stroke="#2563EB" stroke-width="2.0"/>
+<circle cx="450.0" cy="352.0" r="4.5" fill="#2563EB" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="472.0" y1="308.0" x2="496.0" y2="350.0" stroke="#2563EB" stroke-width="2.0"/>
+<circle cx="496.0" cy="350.0" r="4.5" fill="#2563EB" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="472.0" y1="308.0" x2="488.0" y2="232.0" stroke="#7C3AED" stroke-width="3.2" stroke-dasharray="6,3"/>
+<circle cx="488.0" cy="232.0" r="6.5" fill="#7C3AED" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="500.0" y="236.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#5B21B6" text-anchor="start">v (2-hop!)</text>
+<circle cx="472.0" cy="308.0" r="6.5" fill="#0F172A" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="458.0" y="302.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="end">u</text>
+<text x="472.0" y="398.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" fill="#0F172A" text-anchor="middle">Scans ONLY 2-hop graph neighbors</text>
+<text x="472.0" y="416.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#5B21B6" text-anchor="middle">64 ms on n=10k (15.8x faster!)</text>
+<rect x="652.0" y="112.0" width="604.0" height="352.0" rx="10" fill="#FFFFFF" fill-opacity="1.00" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="652.0" y="112.0" width="604.0" height="40.0" rx="10" fill="#DBEAFE" fill-opacity="1.00"/>
+<rect x="652.0" y="138.0" width="604.0" height="14.0" fill="#DBEAFE" fill-opacity="1.00"/>
+<text x="670.0" y="138.0" font-family="Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#1E3A8A" text-anchor="start">2. Native C (-O3) Build Time on PCB Maps (n = 10,000, Log Scale)</text>
+<text x="830.0" y="192.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="end">2D Delaunay (Walk-BFS)</text>
+<rect x="840.0" y="178.0" width="29.0" height="22.0" rx="4" fill="#D97706" fill-opacity="1.00"/>
+<text x="877.0" y="193.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">6.3 ms   |  6.0 deg</text>
+<text x="830.0" y="234.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="end">2D k-d tree Q2NN</text>
+<rect x="840.0" y="220.0" width="78.0" height="22.0" rx="4" fill="#64748B" fill-opacity="1.00"/>
+<text x="926.0" y="235.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">21.7 ms   | 11.6 deg</text>
+<text x="830.0" y="276.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="end">*2-Pass lensGraft</text>
+<rect x="840.0" y="262.0" width="101.0" height="22.0" rx="4" fill="#059669" fill-opacity="1.00"/>
+<text x="949.0" y="277.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#059669" text-anchor="start">38.3 ms   | 16.8 deg</text>
+<text x="830.0" y="318.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="end">*2P + 2-Hop Local Yao</text>
+<rect x="840.0" y="304.0" width="122.0" height="22.0" rx="4" fill="#7C3AED" fill-opacity="1.00"/>
+<text x="970.0" y="319.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7C3AED" text-anchor="start">64.3 ms   | 19.8 deg</text>
+<text x="830.0" y="360.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="end">2P + Global k-d Yao</text>
+<rect x="840.0" y="346.0" width="170.0" height="22.0" rx="4" fill="#94A3B8" fill-opacity="1.00"/>
+<text x="1018.0" y="361.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">217.0 ms   | 19.8 deg</text>
+<text x="830.0" y="402.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="end">Normal k-d Fixed Yao-8</text>
+<rect x="840.0" y="388.0" width="232.0" height="22.0" rx="4" fill="#64748B" fill-opacity="1.00"/>
+<text x="1080.0" y="403.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">1,014 ms   | 12.7 deg</text>
+<rect x="670.0" y="418.0" width="568.0" height="32.0" rx="6" fill="#EDE9FE" fill-opacity="1.00" stroke="#7C3AED" stroke-width="1.1"/>
+<text x="954.0" y="439.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#5B21B6" text-anchor="middle">2-Hop Local YaoCone is 3.4x faster than Global k-d Yao &amp; 15.8x faster than Yao-8!</text>
+<rect x="24.0" y="484.0" width="604.0" height="352.0" rx="10" fill="#FFFFFF" fill-opacity="1.00" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="24.0" y="484.0" width="604.0" height="40.0" rx="10" fill="#EDE9FE" fill-opacity="1.00"/>
+<rect x="24.0" y="510.0" width="604.0" height="14.0" fill="#EDE9FE" fill-opacity="1.00"/>
+<text x="42.0" y="510.0" font-family="Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#5B21B6" text-anchor="start">3. Breaking the PCB Corridor Wall (250 PCB Maps = 20,000 Edges)</text>
+<text x="210.0" y="564.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="end">Q2NN (4-cone)</text>
+<rect x="220.0" y="550.0" width="271.0" height="22.0" rx="4" fill="#94A3B8" fill-opacity="1.00"/>
+<text x="499.0" y="565.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">229 misses (98.86%)</text>
+<text x="210.0" y="606.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="end">Fixed Yao-8</text>
+<rect x="220.0" y="592.0" width="160.0" height="22.0" rx="4" fill="#64748B" fill-opacity="1.00"/>
+<text x="388.0" y="607.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">136 misses (99.32%)</text>
+<text x="210.0" y="648.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="end">Q3NN (4-cone)</text>
+<rect x="220.0" y="634.0" width="120.0" height="22.0" rx="4" fill="#64748B" fill-opacity="1.00"/>
+<text x="348.0" y="649.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start">102 misses (99.49%)</text>
+<text x="210.0" y="690.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="end">*2-Pass (240-&gt;215)</text>
+<rect x="220.0" y="676.0" width="67.0" height="22.0" rx="4" fill="#059669" fill-opacity="1.00"/>
+<text x="295.0" y="691.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#059669" text-anchor="start">57 misses (99.72%)</text>
+<text x="210.0" y="732.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="end">*2-Pass (245-&gt;240) [wall]</text>
+<rect x="220.0" y="718.0" width="54.0" height="22.0" rx="4" fill="#047857" fill-opacity="1.00"/>
+<text x="282.0" y="733.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#047857" text-anchor="start">46 misses (99.77%)</text>
+<text x="210.0" y="774.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="end">*2P(215)+2HopYao (95°)</text>
+<rect x="220.0" y="760.0" width="44.0" height="22.0" rx="4" fill="#7C3AED" fill-opacity="1.00"/>
+<text x="272.0" y="775.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7C3AED" text-anchor="start">38 misses (99.81%)</text>
+<rect x="42.0" y="790.0" width="568.0" height="32.0" rx="6" fill="#F8FAFC" fill-opacity="1.00" stroke="#E2E8F0" stroke-width="1.1"/>
+<text x="326.0" y="811.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.2" font-weight="bold" fill="#5B21B6" text-anchor="middle">Also rescues pr2392 (2 -&gt; 0 misses) and hits 100.000% (0 misses) on 19 official TSPLIB!</text>
+<rect x="652.0" y="484.0" width="604.0" height="352.0" rx="10" fill="#FFFFFF" fill-opacity="1.00" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="652.0" y="484.0" width="604.0" height="40.0" rx="10" fill="#D1FAE5" fill-opacity="1.00"/>
+<rect x="652.0" y="510.0" width="604.0" height="14.0" fill="#D1FAE5" fill-opacity="1.00"/>
+<text x="670.0" y="510.0" font-family="Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#047857" text-anchor="start">4. End-to-End PCB_1000 Tour Quality (Avg of 5 Maps, 60-Kick ILS)</text>
+<text x="856.0" y="573.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.8" fill="#475569" text-anchor="end">Plain Delaunay (baseline)</text>
+<rect x="866.0" y="558.0" width="14.0" height="25.0" rx="5" fill="#D97706" fill-opacity="1.00"/>
+<text x="888.0" y="574.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="start">18,595.1 (baseline)</text>
+<text x="856.0" y="621.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.8" font-weight="bold" fill="#0F172A" text-anchor="end">*2-Pass lensGraft (240-&gt;215)</text>
+<rect x="866.0" y="606.0" width="123.0" height="25.0" rx="5" fill="#059669" fill-opacity="1.00"/>
+<text x="997.0" y="622.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#059669" text-anchor="start">18,297.4 (-1.60%)</text>
+<text x="856.0" y="669.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.8" fill="#475569" text-anchor="end">Fixed Yao-8</text>
+<rect x="866.0" y="654.0" width="132.0" height="25.0" rx="5" fill="#64748B" fill-opacity="1.00"/>
+<text x="1006.0" y="670.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="start">18,278.0 (-1.71%)</text>
+<text x="856.0" y="717.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.8" fill="#475569" text-anchor="end">Q2NN (4-cone)</text>
+<rect x="866.0" y="702.0" width="169.0" height="25.0" rx="5" fill="#64748B" fill-opacity="1.00"/>
+<text x="1043.0" y="718.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="start">18,188.2 (-2.19%)</text>
+<text x="856.0" y="765.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.8" font-weight="bold" fill="#0F172A" text-anchor="end">*2P + 2-Hop Local YaoCone</text>
+<rect x="866.0" y="750.0" width="222.0" height="25.0" rx="5" fill="#7C3AED" fill-opacity="1.00"/>
+<text x="1096.0" y="766.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#7C3AED" text-anchor="start">18,059.6 (-2.88%)</text>
+<rect x="670.0" y="786.0" width="568.0" height="36.0" rx="6" fill="#ECFDF5" fill-opacity="1.00" stroke="#059669" stroke-width="1.1"/>
+<text x="954.0" y="809.0" font-family="Liberation Sans, Arial, sans-serif" font-size="10.8" font-weight="bold" fill="#047857" text-anchor="middle">Best on PCB_1000 (-2.88% vs Del, -1.30% vs 2P) | Pure 2-Pass still wins Clustered_1000 (-3.33%)!</text>
+<text x="24.0" y="846.0" font-family="Liberation Sans, Arial, sans-serif" font-size="11" fill="#64748B" text-anchor="start">Verified in native C (-O3) across 80,000 2D edges, n=1,000..10,000 PCB clouds, and 60-kick Candidate-2-Opt ILS.</text>
+</svg>

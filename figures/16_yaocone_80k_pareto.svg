@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 560" width="1220" height="560">
+<rect width="100%" height="100%" fill="#0b1120" rx="14"/>
+<style>
+  .title { font-family: DejaVu Sans, system-ui, sans-serif; font-size: 21px; font-weight: 700; fill: #f8fafc; }
+  .sub { font-family: DejaVu Sans, system-ui, sans-serif; font-size: 13px; fill: #94a3b8; }
+  .pt { font-family: DejaVu Sans, system-ui, sans-serif; font-size: 15px; font-weight: 700; fill: #e2e8f0; }
+  .ax { font-family: DejaVu Sans Mono, monospace; font-size: 11px; fill: #94a3b8; }
+  .lbl { font-family: DejaVu Sans, system-ui, sans-serif; font-size: 11.5px; font-weight: 600; fill: #e2e8f0; }
+  .hi { font-family: DejaVu Sans, system-ui, sans-serif; font-size: 12px; font-weight: 700; fill: #34d399; }
+</style>
+<text x="28" y="38" class="title">2-Hop Local YaoConeGraft: Breaking the 2D PCB Corridor Recall Wall</text>
+<text x="28" y="60" class="sub">Zero k-d tree · O(n · d²) graph-local empty-wedge repair · ↖ Top-Left = Better (Sparser Degree + Higher Recall)</text>
+<rect x="28" y="84" width="680" height="444" fill="#111827" stroke="#1f2937" rx="10"/>
+<text x="46" y="112" class="pt">A. PCB Corridor Pareto Frontier (20,000 PCB Edges · Sweep B)</text>
+<text x="690" y="112" text-anchor="end" class="hi">↖ Better</text>
+<rect x="102" y="138" width="576" height="336" fill="#0f172a" rx="6"/>
+<line x1="102" y1="462.6" x2="678" y2="462.6" stroke="#1e293b" stroke-width="1"/>
+<text x="94" y="466.6" text-anchor="end" class="ax">98.6%</text>
+<line x1="102" y1="371.1" x2="678" y2="371.1" stroke="#1e293b" stroke-width="1"/>
+<text x="94" y="375.1" text-anchor="end" class="ax">99.0%</text>
+<line x1="102" y1="279.7" x2="678" y2="279.7" stroke="#1e293b" stroke-width="1"/>
+<text x="94" y="283.7" text-anchor="end" class="ax">99.4%</text>
+<line x1="102" y1="211.1" x2="678" y2="211.1" stroke="#1e293b" stroke-width="1"/>
+<text x="94" y="215.1" text-anchor="end" class="ax">99.7%</text>
+<line x1="102" y1="142.6" x2="678" y2="142.6" stroke="#1e293b" stroke-width="1"/>
+<text x="94" y="146.6" text-anchor="end" class="ax">100.0%</text>
+<line x1="162.6" y1="138" x2="162.6" y2="474" stroke="#1e293b" stroke-width="1"/>
+<text x="162.6" y="492" text-anchor="middle" class="ax">10</text>
+<line x1="314.2" y1="138" x2="314.2" y2="474" stroke="#1e293b" stroke-width="1"/>
+<text x="314.2" y="492" text-anchor="middle" class="ax">12</text>
+<line x1="465.8" y1="138" x2="465.8" y2="474" stroke="#1e293b" stroke-width="1"/>
+<text x="465.8" y="492" text-anchor="middle" class="ax">14</text>
+<line x1="617.4" y1="138" x2="617.4" y2="474" stroke="#1e293b" stroke-width="1"/>
+<text x="617.4" y="492" text-anchor="middle" class="ax">16</text>
+<text x="390.0" y="512" text-anchor="middle" class="ax">Average Degree (Left = Sparser)</text>
+<polyline points="200.5,291.1 344.5,207.7 503.7,198.6 549.2,186.0" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="5 4" opacity="0.75"/>
+<circle cx="177.8" cy="439.7" r="5.5" fill="#64748b" stroke="none" stroke-width="1.8"/>
+<text x="189.8" y="443.7" text-anchor="start" class="lbl">Fixed Yao-6</text>
+<circle cx="170.2" cy="371.1" r="5.5" fill="#64748b" stroke="none" stroke-width="1.8"/>
+<text x="182.2" y="375.1" text-anchor="start" class="lbl">Q2NN</text>
+<circle cx="367.3" cy="304.9" r="5.5" fill="#f59e0b" stroke="none" stroke-width="1.8"/>
+<text x="379.3" y="308.9" text-anchor="start" class="lbl">Fixed Yao-8 (k-d, 1014 ms)</text>
+<circle cx="200.5" cy="291.1" r="5.5" fill="#94a3b8" stroke="none" stroke-width="1.8"/>
+<text x="212.5" y="285.1" text-anchor="start" class="lbl">Delaunay + Q2NN</text>
+<circle cx="518.8" cy="213.4" r="5.5" fill="#94a3b8" stroke="none" stroke-width="1.8"/>
+<text x="530.8" y="219.4" text-anchor="start" class="lbl">Q3NN</text>
+<circle cx="344.5" cy="207.7" r="5.5" fill="#38bdf8" stroke="none" stroke-width="1.8"/>
+<text x="332.5" y="225.7" text-anchor="end" class="lbl" style="fill:#38bdf8">2-Pass lensGraft (57 PCB miss)</text>
+<circle cx="503.7" cy="198.6" r="7.5" fill="#10b981" stroke="#f8fafc" stroke-width="1.8"/>
+<text x="491.7" y="186.6" text-anchor="end" class="hi">lensGraft + YaoCone 110°</text>
+<circle cx="549.2" cy="186.0" r="7.5" fill="#34d399" stroke="#f8fafc" stroke-width="1.8"/>
+<text x="537.2" y="170.0" text-anchor="end" class="hi">lensGraft + YaoCone 95° (38 miss, -33%)</text>
+<rect x="728" y="84" width="464" height="444" fill="#111827" stroke="#1f2937" rx="10"/>
+<text x="746" y="112" class="pt">B. Standalone TSPLIB Rescues (No lensGraft)</text>
+<text x="746" y="133" class="sub">19 Official TSPLIB Maps (3,304 edges): 25 → 14 misses (-44%)</text>
+<text x="840" y="178" text-anchor="end" class="ax">pcb442 (PCB)</text>
+<rect x="850" y="164" width="126" height="11" fill="#475569" rx="2"/>
+<text x="982" y="174" class="ax">3 DT</text>
+<rect x="850" y="177" width="42" height="11" fill="#10b981" rx="2"/>
+<text x="898" y="187" class="hi">1 Yao95</text>
+<text x="840" y="216" text-anchor="end" class="ax">pr1002 (PCB)</text>
+<rect x="850" y="202" width="252" height="11" fill="#475569" rx="2"/>
+<text x="1108" y="212" class="ax">6 DT</text>
+<rect x="850" y="215" width="210" height="11" fill="#10b981" rx="2"/>
+<text x="1066" y="225" class="hi">5 Yao95</text>
+<text x="840" y="254" text-anchor="end" class="ax">pr76 (PCB)</text>
+<rect x="850" y="240" width="84" height="11" fill="#475569" rx="2"/>
+<text x="940" y="250" class="ax">2 DT</text>
+<rect x="850" y="253" width="4" height="11" fill="#10b981" rx="2"/>
+<text x="860" y="263" class="hi">0 Yao95</text>
+<text x="840" y="292" text-anchor="end" class="ax">ch130</text>
+<rect x="850" y="278" width="84" height="11" fill="#475569" rx="2"/>
+<text x="940" y="288" class="ax">2 DT</text>
+<rect x="850" y="291" width="4" height="11" fill="#10b981" rx="2"/>
+<text x="860" y="301" class="hi">0 Yao95</text>
+<text x="840" y="330" text-anchor="end" class="ax">st70</text>
+<rect x="850" y="316" width="84" height="11" fill="#475569" rx="2"/>
+<text x="940" y="326" class="ax">2 DT</text>
+<rect x="850" y="329" width="4" height="11" fill="#10b981" rx="2"/>
+<text x="860" y="339" class="hi">0 Yao95</text>
+<text x="840" y="368" text-anchor="end" class="ax">lin105</text>
+<rect x="850" y="354" width="84" height="11" fill="#475569" rx="2"/>
+<text x="940" y="364" class="ax">2 DT</text>
+<rect x="850" y="367" width="42" height="11" fill="#10b981" rx="2"/>
+<text x="898" y="377" class="hi">1 Yao95</text>
+<text x="840" y="406" text-anchor="end" class="ax">eil101</text>
+<rect x="850" y="392" width="84" height="11" fill="#475569" rx="2"/>
+<text x="940" y="402" class="ax">2 DT</text>
+<rect x="850" y="405" width="42" height="11" fill="#10b981" rx="2"/>
+<text x="898" y="415" class="hi">1 Yao95</text>
+<rect x="746" y="440" width="428" height="70" fill="#0f172a" stroke="#334155" rx="8"/>
+<text x="758" y="464" class="hi">Native C (-O3) Speed (n = 10,000 PCB):</text>
+<text x="758" y="484" class="lbl">2-Hop YaoCone: 64.3 ms (+26 ms over lensGraft)</text>
+<text x="758" y="501" class="sub">3.4× faster than Global k-d · 15.8× faster than Fixed Yao-8</text>
+</svg>
