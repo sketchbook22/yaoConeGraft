@@ -1,5 +1,7 @@
 # `YaoConeGraft`
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24992857.svg)](https://doi.org/10.5281/zenodo.24992857)
+
 **Zero-$k$-d-Tree 2-Hop Local Empty-Wedge Graph Repair for 2D Euclidean TSP**
 
 `2-Hop Local YaoConeGraft` is an adaptive, spatial-index-free geometric grafting operator for 2D Euclidean graphs. Unlike classic fixed-cone Yao graphs (Yao, 1982), it detects empty angular wedges ($\ge 110^\circ$) among each vertex's local Delaunay neighbors (within $3\,d_{\min}(u)$) and scans **only the vertex's 2-hop graph neighborhood** to graft the closest non-adjacent vertex inside that wedge—running in **$O(n \cdot d^2)$** time with degree cap $d$ and zero $k$-d tree.
@@ -36,4 +38,4 @@ See [TECHNICAL_REPORT.md](TECHNICAL_REPORT.md) and [FINDINGS_WINS.md](FINDINGS_W
 
 ## Citation & License
 
-Licensed under the [MIT License](LICENSE). See [CITATION.cff](CITATION.cff) for citation metadata and [ATTRIBUTIONS.md](ATTRIBUTIONS.md) for references.
+Licensed under the [MIT License](LICENSE). Permanently archived on Zenodo: **[DOI: 10.5281/zenodo.24992857](https://doi.org/10.5281/zenodo.24992857)**. See [CITATION.cff](CITATION.cff) for citation metadata and [ATTRIBUTIONS.md](ATTRIBUTIONS.md) for references.
