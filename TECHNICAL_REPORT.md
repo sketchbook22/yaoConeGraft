@@ -57,3 +57,8 @@ Given a 2D Euclidean point set $P \subset \mathbb{R}^2$ and a base geometric gra
 ## 3. Artifacts & Figures
 * `figures/16_yaocone_80k_pareto.{png,svg}` — 80,000-edge 2D `YaoConeGraft` vs. Fixed Yao-6/8 & Quadrant NN Pareto frontier
 * `figures/17_yaocone_infographic.{png,svg}` — `2-Hop Local YaoConeGraft` 4-panel overview & `n = 10,000` native C timing
+
+---
+
+## 4. AI Disclosure
+AI coding and research assistants (LLMs) were used extensively in the research exploration, Python/C99 implementation, benchmarking harness design, chart generation, and documentation drafting for `YaoConeGraft`. The human author directed the project and executed the tests and benchmarks, but has not exhaustively audited every line of generated code or every claim. Users should independently verify results before relying on them; the project is provided "AS IS" without warranty under the MIT License.

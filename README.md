@@ -36,6 +36,12 @@ See [TECHNICAL_REPORT.md](TECHNICAL_REPORT.md) and [FINDINGS_WINS.md](FINDINGS_W
 
 ---
 
+## AI Disclosure
+
+AI coding and research assistants (LLMs) were used extensively in the research exploration, Python/C99 implementation, benchmarking harness design, chart generation, and documentation drafting for `YaoConeGraft`. The human author directed the project and executed the tests and benchmarks, but has not exhaustively audited every line of generated code or every claim. Users should independently verify results before relying on them; the project is provided "AS IS" without warranty under the MIT License.
+
+---
+
 ## Citation & License
 
 Licensed under the [MIT License](LICENSE). Permanently archived on Zenodo: **[DOI: 10.5281/zenodo.24992857](https://doi.org/10.5281/zenodo.24992857)**. See [CITATION.cff](CITATION.cff) for citation metadata and [ATTRIBUTIONS.md](ATTRIBUTIONS.md) for references.
